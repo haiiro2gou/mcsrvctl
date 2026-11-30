@@ -47,7 +47,7 @@
     "typescript-eslint": "8.73.0"
   },
   "dependencies": {
-    "@kubernetes/client-node": "1.4.0",
+    "@kubernetes/client-node": "2.0.2",
     "discord.js": "14.28.1",
     "minecraft-status": "1.1.0"
   },
